@@ -7,4 +7,4 @@
 （https://takumouse.github.io/assessment/assessment.html）
 
 ##　診断結果
-[こちら]（Results）
+[こちら](Results)
