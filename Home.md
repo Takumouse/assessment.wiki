@@ -6,5 +6,5 @@
 こちらのリンクから遊べることができます。
 （https://takumouse.github.io/assessment/assessment.html）
 
-##　診断結果
+## 診断結果
 [こちら](Results)
